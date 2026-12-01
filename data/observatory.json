@@ -1,48 +1,48 @@
 {
  "title": "Observatorio de Suplantación de Correo — República Dominicana",
- "scanDate": "2026-11-29",
+ "scanDate": "2026-11-30",
  "method": "Consultas DNS públicas (DNS-over-HTTPS) sobre el dominio web principal de cada organización. Sin escaneo de puertos ni interacción con servidores de correo.",
  "sample": {
   "scanned": 255,
   "notResolving": 18,
   "excluded": 9,
-  "inconclusive": 2,
-  "analyzed": 226
+  "inconclusive": 3,
+  "analyzed": 225
  },
  "overall": {
-  "n": 226,
+  "n": 225,
   "dmarc": {
-   "missing": 24.3,
-   "none": 26.1,
-   "quarantine": 23,
-   "reject": 26.5,
+   "missing": 24.4,
+   "none": 25.8,
+   "quarantine": 23.1,
+   "reject": 26.7,
    "counts": {
     "missing": 55,
-    "none": 59,
+    "none": 58,
     "quarantine": 52,
     "reject": 60
    }
   },
-  "spoofable": 50.4,
-  "spoofableCount": 114,
-  "fakeDelivered": 52.7,
-  "subdomainSpoofable": 54,
+  "spoofable": 50.2,
+  "spoofableCount": 113,
+  "fakeDelivered": 52.4,
+  "subdomainSpoofable": 53.8,
   "spf": {
    "missing": 10.2,
    "broken": 6.2,
    "passAll": 0,
    "neutralOrNoAll": 0.9,
-   "hardfail": 58.4
+   "hardfail": 58.2
   },
-  "rua": 57.5,
-  "dkimFound": 73.5,
-  "dkimWeak": 36.3,
+  "rua": 57.8,
+  "dkimFound": 73.3,
+  "dkimWeak": 36.4,
   "mtaSts": 2.2,
   "mtaStsEnforce": 1,
   "tlsRpt": 2.2,
   "dnssec": 0.9,
   "bimi": 4,
-  "caa": 9.7,
+  "caa": 9.8,
   "avgScore": 54,
   "grades": [
    {
@@ -63,7 +63,7 @@
    },
    {
     "grade": "E",
-    "count": 29
+    "count": 28
    },
    {
     "grade": "F",
@@ -452,33 +452,33 @@
   },
   {
    "sector": "Gobierno",
-   "n": 70,
+   "n": 69,
    "dmarc": {
-    "missing": 18.6,
-    "none": 32.9,
-    "quarantine": 25.7,
-    "reject": 22.9,
+    "missing": 18.8,
+    "none": 31.9,
+    "quarantine": 26.1,
+    "reject": 23.2,
     "counts": {
      "missing": 13,
-     "none": 23,
+     "none": 22,
      "quarantine": 18,
      "reject": 16
     }
    },
-   "spoofable": 51.4,
-   "spoofableCount": 36,
-   "fakeDelivered": 52.9,
-   "subdomainSpoofable": 54.3,
+   "spoofable": 50.7,
+   "spoofableCount": 35,
+   "fakeDelivered": 52.2,
+   "subdomainSpoofable": 53.6,
    "spf": {
-    "missing": 8.6,
+    "missing": 8.7,
     "broken": 2.9,
     "passAll": 0,
     "neutralOrNoAll": 0,
-    "hardfail": 67.1
+    "hardfail": 66.7
    },
-   "rua": 61.4,
-   "dkimFound": 65.7,
-   "dkimWeak": 30,
+   "rua": 62.3,
+   "dkimFound": 65.2,
+   "dkimWeak": 30.4,
    "mtaSts": 1.4,
    "mtaStsEnforce": 0,
    "tlsRpt": 1.4,
@@ -505,7 +505,7 @@
     },
     {
      "grade": "E",
-     "count": 11
+     "count": 10
     },
     {
      "grade": "F",
@@ -580,18 +580,18 @@
  "providers": [
   {
    "id": "m365",
-   "count": 116,
-   "share": 51.3
+   "count": 115,
+   "share": 51.1
   },
   {
    "id": "google",
    "count": 35,
-   "share": 15.5
+   "share": 15.6
   },
   {
    "id": "other",
    "count": 33,
-   "share": 14.6
+   "share": 14.7
   },
   {
    "id": "sin-correo",
