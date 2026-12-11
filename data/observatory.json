@@ -1,6 +1,6 @@
 {
  "title": "Observatorio de Suplantación de Correo — República Dominicana",
- "scanDate": "2026-12-09",
+ "scanDate": "2026-12-10",
  "method": "Consultas DNS públicas (DNS-over-HTTPS) sobre el dominio web principal de cada organización. Sin escaneo de puertos ni interacción con servidores de correo.",
  "sample": {
   "scanned": 255,
@@ -12,32 +12,32 @@
  "overall": {
   "n": 226,
   "dmarc": {
-   "missing": 24.3,
+   "missing": 23.9,
    "none": 26.5,
    "quarantine": 23,
-   "reject": 26.1,
+   "reject": 26.5,
    "counts": {
-    "missing": 55,
+    "missing": 54,
     "none": 60,
     "quarantine": 52,
-    "reject": 59
+    "reject": 60
    }
   },
-  "spoofable": 50.9,
-  "spoofableCount": 115,
-  "fakeDelivered": 53.1,
-  "subdomainSpoofable": 54.4,
+  "spoofable": 50.4,
+  "spoofableCount": 114,
+  "fakeDelivered": 52.7,
+  "subdomainSpoofable": 54,
   "spf": {
-   "missing": 10.2,
+   "missing": 10.6,
    "broken": 6.2,
    "passAll": 0,
    "neutralOrNoAll": 0.9,
-   "hardfail": 58.8
+   "hardfail": 58
   },
-  "rua": 57.5,
+  "rua": 58,
   "dkimFound": 73.5,
   "dkimWeak": 36.3,
-  "mtaSts": 2.7,
+  "mtaSts": 2.2,
   "mtaStsEnforce": 1,
   "tlsRpt": 2.2,
   "dnssec": 0.9,
@@ -51,7 +51,7 @@
    },
    {
     "grade": "B",
-    "count": 43
+    "count": 44
    },
    {
     "grade": "C",
@@ -67,7 +67,7 @@
    },
    {
     "grade": "F",
-    "count": 65
+    "count": 64
    }
   ]
  },
@@ -218,11 +218,11 @@
    "fakeDelivered": 62.5,
    "subdomainSpoofable": 62.5,
    "spf": {
-    "missing": 20.8,
+    "missing": 25,
     "broken": 0,
     "passAll": 0,
     "neutralOrNoAll": 4.2,
-    "hardfail": 58.3
+    "hardfail": 54.2
    },
    "rua": 45.8,
    "dkimFound": 66.7,
@@ -454,38 +454,38 @@
    "sector": "Gobierno",
    "n": 70,
    "dmarc": {
-    "missing": 18.6,
+    "missing": 17.1,
     "none": 34.3,
     "quarantine": 25.7,
-    "reject": 21.4,
+    "reject": 22.9,
     "counts": {
-     "missing": 13,
+     "missing": 12,
      "none": 24,
      "quarantine": 18,
-     "reject": 15
+     "reject": 16
     }
    },
-   "spoofable": 52.9,
-   "spoofableCount": 37,
-   "fakeDelivered": 54.3,
-   "subdomainSpoofable": 55.7,
+   "spoofable": 51.4,
+   "spoofableCount": 36,
+   "fakeDelivered": 52.9,
+   "subdomainSpoofable": 54.3,
    "spf": {
     "missing": 8.6,
     "broken": 2.9,
     "passAll": 0,
     "neutralOrNoAll": 0,
-    "hardfail": 68.6
+    "hardfail": 67.1
    },
-   "rua": 61.4,
+   "rua": 62.9,
    "dkimFound": 65.7,
    "dkimWeak": 30,
-   "mtaSts": 2.9,
+   "mtaSts": 1.4,
    "mtaStsEnforce": 0,
    "tlsRpt": 1.4,
    "dnssec": 0,
    "bimi": 0,
    "caa": 4.3,
-   "avgScore": 53,
+   "avgScore": 54,
    "grades": [
     {
      "grade": "A",
@@ -493,7 +493,7 @@
     },
     {
      "grade": "B",
-     "count": 10
+     "count": 11
     },
     {
      "grade": "C",
@@ -509,7 +509,7 @@
     },
     {
      "grade": "F",
-     "count": 16
+     "count": 15
     }
    ]
   },
