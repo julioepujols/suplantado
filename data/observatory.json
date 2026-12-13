@@ -1,6 +1,6 @@
 {
  "title": "Observatorio de Suplantación de Correo — República Dominicana",
- "scanDate": "2026-12-11",
+ "scanDate": "2026-12-12",
  "method": "Consultas DNS públicas (DNS-over-HTTPS) sobre el dominio web principal de cada organización. Sin escaneo de puertos ni interacción con servidores de correo.",
  "sample": {
   "scanned": 255,
@@ -12,13 +12,13 @@
  "overall": {
   "n": 226,
   "dmarc": {
-   "missing": 23.9,
-   "none": 26.5,
+   "missing": 23.5,
+   "none": 27,
    "quarantine": 23,
    "reject": 26.5,
    "counts": {
-    "missing": 54,
-    "none": 60,
+    "missing": 53,
+    "none": 61,
     "quarantine": 52,
     "reject": 60
    }
@@ -34,7 +34,7 @@
    "neutralOrNoAll": 0.9,
    "hardfail": 58.4
   },
-  "rua": 58,
+  "rua": 58.4,
   "dkimFound": 73.5,
   "dkimWeak": 36.3,
   "mtaSts": 2.2,
@@ -139,13 +139,13 @@
    "sector": "Medios",
    "n": 16,
    "dmarc": {
-    "missing": 37.5,
-    "none": 43.8,
+    "missing": 31.3,
+    "none": 50,
     "quarantine": 12.5,
     "reject": 6.3,
     "counts": {
-     "missing": 6,
-     "none": 7,
+     "missing": 5,
+     "none": 8,
      "quarantine": 2,
      "reject": 1
     }
@@ -161,7 +161,7 @@
     "neutralOrNoAll": 0,
     "hardfail": 37.5
    },
-   "rua": 25,
+   "rua": 31.3,
    "dkimFound": 68.8,
    "dkimWeak": 6.3,
    "mtaSts": 0,
@@ -170,7 +170,7 @@
    "dnssec": 0,
    "bimi": 0,
    "caa": 25,
-   "avgScore": 37,
+   "avgScore": 38,
    "grades": [
     {
      "grade": "A",
@@ -595,13 +595,13 @@
   },
   {
    "id": "sin-correo",
-   "count": 16,
-   "share": 7.1
+   "count": 17,
+   "share": 7.5
   },
   {
    "id": "cpanel",
-   "count": 12,
-   "share": 5.3
+   "count": 11,
+   "share": 4.9
   },
   {
    "id": "proofpoint",
