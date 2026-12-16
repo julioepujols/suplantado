@@ -1,6 +1,6 @@
 {
  "title": "Observatorio de Suplantación de Correo — República Dominicana",
- "scanDate": "2026-12-14",
+ "scanDate": "2026-12-15",
  "method": "Consultas DNS públicas (DNS-over-HTTPS) sobre el dominio web principal de cada organización. Sin escaneo de puertos ni interacción con servidores de correo.",
  "sample": {
   "scanned": 255,
@@ -32,7 +32,7 @@
    "broken": 6.2,
    "passAll": 0,
    "neutralOrNoAll": 0.9,
-   "hardfail": 58.1
+   "hardfail": 58.6
   },
   "rua": 58.1,
   "dkimFound": 73.1,
@@ -42,7 +42,7 @@
   "tlsRpt": 2.2,
   "dnssec": 0.9,
   "bimi": 4,
-  "caa": 9.7,
+  "caa": 10.1,
   "avgScore": 54,
   "grades": [
    {
@@ -421,7 +421,7 @@
    "tlsRpt": 0,
    "dnssec": 0,
    "bimi": 2.9,
-   "caa": 2.9,
+   "caa": 5.7,
    "avgScore": 49,
    "grades": [
     {
@@ -474,7 +474,7 @@
     "broken": 2.9,
     "passAll": 0,
     "neutralOrNoAll": 0,
-    "hardfail": 67.1
+    "hardfail": 68.6
    },
    "rua": 62.9,
    "dkimFound": 65.7,
